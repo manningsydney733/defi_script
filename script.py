@@ -6,3 +6,5 @@ def calculate_hash(data): return hash(data)  # Placeholder for hash function
 def batch_transactions(txs): return txs  # Batch processing
 
 plugins = []  # Plugin support
+
+def rollback(): pass  # Rollback function
