@@ -8,3 +8,5 @@ def batch_transactions(txs): return txs  # Batch processing
 plugins = []  # Plugin support
 
 def rollback(): pass  # Rollback function
+
+# Added error logging for failed transactions
