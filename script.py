@@ -12,3 +12,5 @@ def rollback(): pass  # Rollback function
 # Added error logging for failed transactions
 
 def sign_transaction(tx): return tx  # Signature placeholder
+
+cache = {}  # Simple cache for queries
