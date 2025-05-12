@@ -16,3 +16,5 @@ def sign_transaction(tx): return tx  # Signature placeholder
 cache = {}  # Simple cache for queries
 
 def deploy_contract(code): pass  # Contract deployment
+
+thread_lock = None  # Thread safety
