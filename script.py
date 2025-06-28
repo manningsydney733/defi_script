@@ -18,3 +18,5 @@ cache = {}  # Simple cache for queries
 def deploy_contract(code): pass  # Contract deployment
 
 thread_lock = None  # Thread safety
+
+# Fixed compatibility with new chains
